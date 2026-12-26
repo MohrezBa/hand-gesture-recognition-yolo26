@@ -5,6 +5,7 @@ runs/
 
 *.pt
 *.onnx
+!weights/*.pt
 *.task
 *.engine
 
